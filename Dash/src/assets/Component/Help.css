@@ -1,0 +1,123 @@
+/* =============== HELPING & GRID SECTIONS =============== */
+.helping {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #fef1ee;
+  padding: 40px 20px;
+}
+
+.contt {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #fef1ee;
+  text-align: center;
+}
+
+.cott h1,
+.flowe h1,
+.resto h1,
+.pets h1 {
+  font-size: 2.4rem;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.cott p,
+.flowe p,
+.resto p,
+.pets p {
+  font-size: 1rem;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.cott button,
+.flowe button,
+.resto button,
+.pets button {
+  background-color: #eb1700;
+  border: none;
+  padding: 12px 25px;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.drink {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #fef1ee;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+/* =============== MEDIA QUERIES =============== */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .cott h1,
+  .flowe h1,
+  .resto h1,
+  .pets h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .cott h1,
+  .flowe h1,
+  .resto h1,
+  .pets h1 {
+    font-size: 1.6rem;
+  }
+
+  .cott p,
+  .flowe p,
+  .resto p,
+  .pets p {
+    font-size: 0.9rem;
+  }
+
+  .cott button,
+  .flowe button,
+  .resto button,
+  .pets button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .cott h1,
+  .flowe h1,
+  .resto h1,
+  .pets h1 {
+    font-size: 1.4rem;
+  }
+
+  .cott p,
+  .flowe p,
+  .resto p,
+  .pets p {
+    font-size: 0.85rem;
+  }
+
+  .cott button,
+  .flowe button,
+  .resto button,
+  .pets button {
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    border-radius: 15px;
+  }
+}

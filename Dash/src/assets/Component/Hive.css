@@ -1,0 +1,141 @@
+/* ================== TABS & TOGGLE SECTION ================== */
+
+.gtmr {
+  text-align: center;
+  font-size: 2.4rem;
+}
+
+/* ----- Tabs Navigation ----- */
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  font-weight: bold;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  font-size: 1.1rem;
+  width: 50%;
+  transition: color 0.3s ease;
+}
+
+.tab.active {
+  color: #000;
+}
+
+.tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  background: #000;
+}
+
+/* ----- Tab Content ----- */
+.tab-content {
+  display: none;
+  justify-content: center;
+  gap: 100px;
+}
+
+.tab-content.active {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ----- Grid Layout ----- */
+.contner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* ----- Column Styling ----- */
+.colu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.colu li {
+  padding: 6px 0;
+}
+
+.colu a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-style: inherit;
+  transition: text-decoration 0.2s ease;
+}
+
+.colu a:hover {
+  text-decoration: underline;
+}
+
+/* ----- Toggle Button ----- */
+.toggle-contner {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#toggleButton {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: black;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.3s ease;
+}
+
+#toggleButton:hover {
+  color: #eb1700;
+}
+
+.toggle-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  line-height: 22px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ================== MEDIA QUERIES ================== */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .contner {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 800px;
+  }
+
+  .tab {
+    font-size: 1rem;
+  }
+
+  .gtmr {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile (≤768px) */
+@med

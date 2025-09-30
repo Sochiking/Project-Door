@@ -1,0 +1,179 @@
+
+/* === Main Footer Container === */
+.site-footer {
+    background-color: #191919;
+    color: #e0e0e0;
+    padding: 50px 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* === General Link Styling (The <a> tag) === */
+.site-footer a {
+    color: #e0e0e0; /* Light gray color for links */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.2s ease-in-out; /* Smooth color change on hover */
+}
+
+.site-footer a:hover {
+    color: #ffffff; /* Make link white on hover */
+    text-decoration: underline; /* Add underline on hover for clarity */
+}
+
+.footer-heading {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+/* === Popular Categories Section === */
+.popular-categories {
+    padding-bottom: 40px;
+    border-bottom: 1px solid #333;
+    margin-bottom: 40px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns */
+    gap: 12px 24px; /* Row and column gap */
+}
+
+.categories-grid a {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* === Main Footer Columns & App Buttons === */
+.main-footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-links-columns {
+    display: flex;
+    gap: 80px; /* Space between "Get to Know Us", "Help", etc. */
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 16px;
+}
+
+.footer-column a {
+    font-size: 14px;
+}
+
+/* App Buttons (Visual approximation of the image) */
+.app-buttons a {
+    display: block;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: 1px solid #4d4d4d;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 15px;
+    text-decoration: none; /* Override general hover underline for buttons */
+}
+.app-buttons a:hover {
+    background-color: #333333;
+    text-decoration: none;
+}
+
+/* === Footer Bottom Bar === */
+.footer-bottom-bar {
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 12px;
+    color: #a1a1a1;
+}
+
+.bottom-bar-left, .bottom-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo-text {
+    font-weight: bold;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.legal-links ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.legal-links a, .copyright {
+    color: #a1a1a1;
+}
+.legal-links a:hover {
+    color: #ffffff;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #a1a1a1;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 22px;
+    color: #a1a1a1;
+}
+.social-icons a:hover {
+    background-color: #a1a1a1;
+    color: #191919;
+    text-decoration: none;
+}
+
+/* === Responsive Design for Smaller Screens === */
+@media (max-width: 1024px) {
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .footer-links-columns {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .main-footer-content, .footer-links-columns {
+        flex-direction: column;
+    }
+    .footer-bottom-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

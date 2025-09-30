@@ -1,0 +1,131 @@
+.get {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.439), rgba(0, 0, 0, 0.62)),
+    url("image3.avif"); /* Replace with your image file name */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+  position: relative;
+  z-index: -1; /* corrected */
+}
+
+.get::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* Optional overlay, already handled by gradient above */
+}
+
+.get h1 {
+  font-size: 2.8rem;
+  font-weight: bolder;
+  margin-bottom: 15px;
+}
+
+.get h3 {
+  font-size: 1.2rem;
+  font-weight: normal; /* corrected */
+  margin-bottom: 15px;
+}
+
+.get p {
+  font-size: 1rem;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.get button {
+  background-color: #eb1700;
+  border: none;
+  padding: 12px 25px;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 15%;
+}
+
+/* ================= MEDIA QUERIES ================= */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .get {
+    height: 45vh;
+    padding: 15px;
+  }
+
+  .get h1 {
+    font-size: 2.2rem;
+  }
+
+  .get h3 {
+    font-size: 1rem;
+  }
+
+  .get p {
+    font-size: 0.95rem;
+  }
+
+  .get button {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .get {
+    height: auto;
+    padding: 40px 15px;
+  }
+
+  .get h1 {
+    font-size: 1.8rem;
+  }
+
+  .get h3 {
+    font-size: 0.95rem;
+  }
+
+  .get p {
+    font-size: 0.9rem;
+  }
+
+  .get button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 12px;
+    margin-bottom: 30px;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .get {
+    padding: 30px 10px;
+  }
+
+  .get h1 {
+    font-size: 1.5rem;
+  }
+
+  .get h3 {
+    font-size: 0.85rem;
+  }
+
+  .get p {
+    font-size: 0.85rem;
+  }
+
+  .get button {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+    border-radius: 15px;
+  }
+}

@@ -1,0 +1,105 @@
+/* =============== SMILE SECTION =============== */
+.img-sect4 {
+  max-width: 100%;
+  height: 470px;
+  border-radius: 10px;
+  margin-top: 40px;
+}
+
+.smile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
+  gap: 5%;
+  padding: 60px;
+  height: 38vh;
+  background-color: #fef1ee;
+}
+
+.mile {
+  flex: 1;
+  max-width: 500px;
+}
+
+.mile h1 {
+  font-size: 2.8rem; /* fixed (was font: 2.8rem) */
+  color: #000;
+  margin-top: 15px;
+  font-style: inherit;
+}
+
+.mile button {
+  background-color: #eb1700;
+  border: none;
+  padding: 12px 25px;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* =============== MEDIA QUERIES =============== */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .smile {
+    padding: 40px;
+    height: auto;
+  }
+
+  .mile h1 {
+    font-size: 2.2rem;
+  }
+
+  .mile button {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  .img-sect4 {
+    height: 350px;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .smile {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 30px 15px;
+  }
+
+  .mile h1 {
+    font-size: 1.8rem;
+  }
+
+  .mile button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 12px;
+  }
+
+  .img-sect4 {
+    height: auto;
+    max-width: 90%;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .smile {
+    padding: 20px 10px;
+  }
+
+  .mile h1 {
+    font-size: 1.5rem;
+  }
+
+  .mile button {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+    border-radius: 15px;
+  }
+}
